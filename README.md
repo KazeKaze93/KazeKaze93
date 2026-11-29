@@ -12,62 +12,59 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/KazeKaze93/sd-webui-style-organizer">
-        <img src="./assets/cards/style-grid.png" alt="Style Grid: browsing and filtering styles in a card grid" width="100%"/>
-      </a>
-      <h3>🎴 Style Grid</h3>
-      A visual card grid in place of the style dropdown: search, categories, favorites, presets, wildcards and
-      preview thumbnails.
-      <br/>
-      <sub><a href="https://github.com/KazeKaze93/sd-webui-style-organizer"><b>sd-webui-style-organizer</b></a> · AUTOMATIC1111 · Forge · reForge</sub><br/>
-      <sub><a href="https://github.com/KazeKaze93/sd-comfyui-style-organizer"><b>sd-comfyui-style-organizer</b></a> · ComfyUI</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/KazeKaze93/sd-comic-lettering">
-        <img src="./assets/cards/comic-lettering.jpg" alt="An image as generated, and the same image lettered" width="100%"/>
-      </a>
-      <h3>💬 Comic Lettering</h3>
-      Finds the gibberish speech bubbles a model draws, wipes them clean and fits your text inside. Adds captions
-      and sound effects too.
-      <br/>
-      <sub><a href="https://github.com/KazeKaze93/sd-comic-lettering"><b>sd-comic-lettering</b></a> · AUTOMATIC1111 · Forge · reForge · ComfyUI</sub>
-    </td>
+    <th width="28%" align="left">Project</th>
+    <th align="left">What it does</th>
+    <th width="22%" align="left">Hosts</th>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/KazeKaze93/sd-text-fix">
-        <img src="./assets/cards/text-fix.jpg" alt="Three images as generated, and the same images with the text fixed" width="100%"/>
-      </a>
-      <h3>🔤 Text Fix</h3>
-      Replaces <code>POLLICE</code> with <code>POLICE</code>: same spot, size, slant and color, blended in by the
-      model. In active development.
-      <br/>
-      <sub><a href="https://github.com/KazeKaze93/sd-text-fix"><b>sd-text-fix</b></a> · AUTOMATIC1111 · Forge · reForge · ComfyUI</sub>
+    <td>
+      🎴 <b>Style Grid</b><br/>
+      <a href="https://github.com/KazeKaze93/sd-webui-style-organizer"><b>sd-webui-style-organizer</b></a><br/>
+      <a href="https://github.com/KazeKaze93/sd-comfyui-style-organizer"><b>sd-comfyui-style-organizer</b></a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/KazeKaze93/sd-anatomy-fix">
-        <img src="./assets/cards/anatomy-fix.jpg" alt="Four fixes, before and after: six fingers, a missing finger, a misshapen button, teeth" width="100%"/>
-      </a>
-      <h3>✋ Anatomy Fix</h3>
-      Mark the spot, roughly draw what should be there, and the model blends your draft in. Start with the
-      <a href="https://civitai.com/articles/40177">complete guide</a>.
-      <br/>
-      <sub><a href="https://github.com/KazeKaze93/sd-anatomy-fix"><b>sd-anatomy-fix</b></a> · AUTOMATIC1111 · Forge · reForge · ComfyUI</sub>
+    <td>A visual card grid in place of the style dropdown: search, categories, favorites, presets, wildcards and preview thumbnails.</td>
+    <td><sub>A1111 · Forge · reForge<br/>ComfyUI</sub></td>
+  </tr>
+  <tr>
+    <td>
+      💬 <b>Comic Lettering</b><br/>
+      <a href="https://github.com/KazeKaze93/sd-comic-lettering"><b>sd-comic-lettering</b></a>
     </td>
+    <td>Finds the gibberish speech bubbles a model draws, wipes them clean and fits your text inside. Adds captions and sound effects too.</td>
+    <td><sub>A1111 · Forge · reForge · ComfyUI</sub></td>
+  </tr>
+  <tr>
+    <td>
+      🔤 <b>Text Fix</b><br/>
+      <a href="https://github.com/KazeKaze93/sd-text-fix"><b>sd-text-fix</b></a>
+    </td>
+    <td>Replaces <code>POLLICE</code> with <code>POLICE</code>: same spot, size, slant and color, blended in by the model. In active development.</td>
+    <td><sub>A1111 · Forge · reForge · ComfyUI</sub></td>
+  </tr>
+  <tr>
+    <td>
+      ✋ <b>Anatomy Fix</b><br/>
+      <a href="https://github.com/KazeKaze93/sd-anatomy-fix"><b>sd-anatomy-fix</b></a>
+    </td>
+    <td>Mark the spot, roughly draw what should be there, and the model blends your draft in. Start with the <a href="https://civitai.com/articles/40177">complete guide</a>.</td>
+    <td><sub>A1111 · Forge · reForge · ComfyUI</sub></td>
+  </tr>
+  <tr>
+    <td>🔁 <a href="https://github.com/KazeKaze93/adetailer-hires-sync"><b>adetailer-hires-sync</b></a></td>
+    <td>Turns ADetailer on for a post-process hires fix, and back off when it finishes.</td>
+    <td><sub>Forge · reForge</sub></td>
+  </tr>
+  <tr>
+    <td>🗂️ <a href="https://github.com/KazeKaze93/RuleDesk"><b>RuleDesk</b></a></td>
+    <td>A userscript for rule34.xxx: artist feed, collections, search panel, download manager. All data stays in your browser.</td>
+    <td><sub>Browser userscript</sub></td>
+  </tr>
+  <tr>
+    <td>🖥️ <a href="https://github.com/KazeKaze93/RuleDesk-Desktop"><b>RuleDesk-Desktop</b></a></td>
+    <td>A desktop client for booru sites with a local database. Archived.</td>
+    <td><sub>Desktop</sub></td>
   </tr>
 </table>
-
-<p align="center">
-  <sub>
-    Smaller things:
-    <a href="https://github.com/KazeKaze93/adetailer-hires-sync">adetailer-hires-sync</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/KazeKaze93/RuleDesk">RuleDesk</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/KazeKaze93/RuleDesk-Desktop">RuleDesk-Desktop</a> (archived)
-  </sub>
-</p>
 
 <br/>
 
