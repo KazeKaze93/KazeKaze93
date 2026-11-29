@@ -55,12 +55,12 @@
     <td><sub>Forge · reForge</sub></td>
   </tr>
   <tr>
-    <td>🗂️ <a href="https://github.com/KazeKaze93/RuleDesk"><b>RuleDesk</b></a></td>
+    <td><img src="./assets/ruledesk.png" width="18" height="18" align="absmiddle" alt=""/> <a href="https://github.com/KazeKaze93/RuleDesk"><b>RuleDesk</b></a></td>
     <td>A userscript for rule34.xxx: artist feed, collections, search panel, download manager. All data stays in your browser.</td>
     <td><sub>Browser userscript</sub></td>
   </tr>
   <tr>
-    <td>🖥️ <a href="https://github.com/KazeKaze93/RuleDesk-Desktop"><b>RuleDesk-Desktop</b></a></td>
+    <td><img src="./assets/ruledesk.png" width="18" height="18" align="absmiddle" alt=""/> <a href="https://github.com/KazeKaze93/RuleDesk-Desktop"><b>RuleDesk-Desktop</b></a></td>
     <td>A desktop client for booru sites with a local database. Archived.</td>
     <td><sub>Desktop</sub></td>
   </tr>
