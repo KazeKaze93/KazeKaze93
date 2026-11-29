@@ -30,7 +30,8 @@ REPOS = [
 ]
 
 HEIGHT = 16
-TOP = 5  # empty space above the row, so it does not stick to the link over it
+TOP = 10  # empty space above the row, so it does not stick to the link over it
+BOTTOM = 4  # and below it, for a cell that lists a second repository underneath
 ICON = 13  # drawn size of a 16px Octicon
 ICON_GAP = 4
 ITEM_GAP = 12
@@ -117,7 +118,7 @@ def render(items):
         '<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" '
         'font-size="12">{body}</g>'
         "</svg>\n"
-    ).format(w=total, h=HEIGHT + TOP, body="".join(parts))
+    ).format(w=total, h=TOP + HEIGHT + BOTTOM, body="".join(parts))
 
 
 def main():
