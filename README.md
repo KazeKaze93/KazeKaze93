@@ -17,30 +17,30 @@
   </tr>
   <tr>
     <td>
-      🎴 <a href="https://github.com/KazeKaze93/sd-webui-style-organizer"><b>Style Grid · WebUI</b></a><br/>
+      <img src="./assets/icons/style-grid.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/sd-webui-style-organizer"><b>Style Grid · WebUI</b></a><br/>
       <a href="https://github.com/KazeKaze93/sd-webui-style-organizer"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/sd-webui-style-organizer.svg" height="30" alt=""/></a><br/>
-      🎴 <a href="https://github.com/KazeKaze93/sd-comfyui-style-organizer"><b>Style Grid · ComfyUI</b></a><br/>
+      <img src="./assets/icons/style-grid.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/sd-comfyui-style-organizer"><b>Style Grid · ComfyUI</b></a><br/>
       <a href="https://github.com/KazeKaze93/sd-comfyui-style-organizer"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/sd-comfyui-style-organizer.svg" height="30" alt=""/></a>
     </td>
     <td>A visual card grid in place of the style dropdown: search, categories, favorites, presets, wildcards and preview thumbnails.</td>
   </tr>
   <tr>
     <td>
-      💬 <a href="https://github.com/KazeKaze93/sd-comic-lettering"><b>Comic Lettering</b></a><br/>
+      <img src="./assets/icons/comic-lettering.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/sd-comic-lettering"><b>Comic Lettering</b></a><br/>
       <a href="https://github.com/KazeKaze93/sd-comic-lettering"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/sd-comic-lettering.svg" height="30" alt=""/></a>
     </td>
     <td>Finds the gibberish speech bubbles a model draws, wipes them clean and fits your text inside. Adds captions and sound effects too.</td>
   </tr>
   <tr>
     <td>
-      🔤 <a href="https://github.com/KazeKaze93/sd-text-fix"><b>Text Fix</b></a><br/>
+      <img src="./assets/icons/text-fix.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/sd-text-fix"><b>Text Fix</b></a><br/>
       <a href="https://github.com/KazeKaze93/sd-text-fix"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/sd-text-fix.svg" height="30" alt=""/></a>
     </td>
     <td>Replaces <code>POLLICE</code> with <code>POLICE</code>: same spot, size, slant and color, blended in by the model. In active development.</td>
   </tr>
   <tr>
     <td>
-      ✋ <a href="https://github.com/KazeKaze93/sd-anatomy-fix"><b>Anatomy Fix</b></a><br/>
+      <img src="./assets/icons/anatomy-fix.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/sd-anatomy-fix"><b>Anatomy Fix</b></a><br/>
       <a href="https://github.com/KazeKaze93/sd-anatomy-fix"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/sd-anatomy-fix.svg" height="30" alt=""/></a>
     </td>
     <td>Mark the spot, roughly draw what should be there, and the model blends your draft in. Start with the <a href="https://civitai.com/articles/40177">complete guide</a>.</td>
