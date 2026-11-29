@@ -15,6 +15,8 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#-text-fix"><b>Text Fix</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#-anatomy-fix"><b>Anatomy Fix</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#-smaller-things"><b>Smaller things</b></a>
 </p>
 
@@ -76,7 +78,7 @@ visual editor.
 
 Image models write `POLLICE` on a police vest and `LTAANING` over a bakery. Text Fix finds that text, wipes it
 and writes yours in its place: same spot, size, slant and color, lit the way the surface under it is lit. The
-model then blends the letters in. An MVP in active development.
+model then blends the letters in. In active development.
 
 <table>
   <tr>
@@ -89,6 +91,29 @@ model then blends the letters in. An MVP in active development.
   <tr>
     <td align="center">
       <a href="https://github.com/KazeKaze93/sd-text-fix"><b>sd-text-fix</b></a><br/>
+      <sub>AUTOMATIC1111 · Forge · reForge · ComfyUI</sub>
+    </td>
+  </tr>
+</table>
+
+## ✋ Anatomy Fix
+
+Six fingers, a missing one, two grown into one, mismatched eyes or earrings. Anatomy Fix does not regenerate the
+area and hope: you mark the spot and roughly draw what should be there (one bone stroke per finger, a copy of the
+good earring, the corners of an eye), and the model only blends your draft in. New to it? Read the
+[complete guide](https://civitai.com/articles/40177).
+
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/KazeKaze93/sd-anatomy-fix">
+        <img src="https://raw.githubusercontent.com/KazeKaze93/sd-anatomy-fix/main/docs/images/hero.jpg" alt="Four fixes, before and after: six fingers, a missing finger, a misshapen button, teeth" width="100%"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/KazeKaze93/sd-anatomy-fix"><b>sd-anatomy-fix</b></a><br/>
       <sub>AUTOMATIC1111 · Forge · reForge · ComfyUI</sub>
     </td>
   </tr>
