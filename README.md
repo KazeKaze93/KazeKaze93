@@ -47,7 +47,7 @@
   </tr>
   <tr>
     <td>
-      🔁 <a href="https://github.com/KazeKaze93/adetailer-hires-sync"><b>adetailer-hires-sync</b></a><br/>
+      <img src="./assets/icons/adetailer-hires-sync.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/adetailer-hires-sync"><b>adetailer-hires-sync</b></a><br/>
       <a href="https://github.com/KazeKaze93/adetailer-hires-sync"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/adetailer-hires-sync.svg" height="30" alt=""/></a>
     </td>
     <td>Turns ADetailer on for a post-process hires fix in Forge / reForge, and back off when it finishes.</td>
