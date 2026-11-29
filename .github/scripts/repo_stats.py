@@ -30,6 +30,7 @@ REPOS = [
 ]
 
 HEIGHT = 16
+TOP = 5  # empty space above the row, so it does not stick to the link over it
 ICON = 13  # drawn size of a 16px Octicon
 ICON_GAP = 4
 ITEM_GAP = 12
@@ -104,8 +105,8 @@ def render(items):
         tw = text_width(text)
         parts.append(
             '<path transform="translate({x} {y}) scale({s})" d="{d}"/>'
-            '<text x="{tx}" y="12" textLength="{tw}" lengthAdjust="spacingAndGlyphs">{t}</text>'.format(
-                x=x, y=(HEIGHT - ICON) / 2.0, s=scale, d=icon, tx=x + ICON + ICON_GAP, tw=tw, t=escape(text)
+            '<text x="{tx}" y="{ty}" textLength="{tw}" lengthAdjust="spacingAndGlyphs">{t}</text>'.format(
+                x=x, y=TOP + (HEIGHT - ICON) / 2.0, s=scale, d=icon, tx=x + ICON + ICON_GAP, ty=TOP + 12, tw=tw, t=escape(text)
             )
         )
         x += ICON + ICON_GAP + tw + ITEM_GAP
@@ -116,7 +117,7 @@ def render(items):
         '<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" '
         'font-size="12">{body}</g>'
         "</svg>\n"
-    ).format(w=total, h=HEIGHT, body="".join(parts))
+    ).format(w=total, h=HEIGHT + TOP, body="".join(parts))
 
 
 def main():
