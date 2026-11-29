@@ -13,6 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      # actions/checkout v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
       # Platane/snk v3
       - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
@@ -20,6 +23,11 @@ jobs:
           outputs: |
             dist/snake-light.svg?color_snake=%23db2777&color_dots=%23ebedf0,%23ddd6fe,%23c4b5fd,%238b5cf6,%235b21b6
             dist/snake-dark.svg?color_snake=%23f472b6&color_dots=%23161b22,%232e1065,%235b21b6,%238b5cf6,%23c4b5fd
+
+      - name: Draw the repository stats badges
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/repo_stats.py dist/stats
 
       - name: Publish to the output branch
         env:
