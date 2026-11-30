@@ -19,6 +19,7 @@ import urllib.request
 from xml.sax.saxutils import escape
 
 REPOS = [
+    "nyxxworks",
     "sd-webui-style-organizer",
     "sd-comfyui-style-organizer",
     "sd-comic-lettering",
