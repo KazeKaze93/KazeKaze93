@@ -17,6 +17,13 @@
   </tr>
   <tr>
     <td>
+      <img src="./assets/icons/nyxxworks.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/nyxxworks"><b>NyxxWorks</b></a><br/>
+      <a href="https://github.com/KazeKaze93/nyxxworks"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/nyxxworks.svg" height="30" alt=""/></a>
+    </td>
+    <td>An interface built around the path of a picture: make a sheet of drafts, pick the best, finish, fix and letter only those. One page for the WebUI family and ComfyUI. In development.</td>
+  </tr>
+  <tr>
+    <td>
       <img src="./assets/icons/style-grid.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/sd-webui-style-organizer"><b>Style Grid · WebUI</b></a><br/>
       <a href="https://github.com/KazeKaze93/sd-webui-style-organizer"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/sd-webui-style-organizer.svg" height="30" alt=""/></a><br/>
       <img src="./assets/icons/style-grid.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/sd-comfyui-style-organizer"><b>Style Grid · ComfyUI</b></a><br/>
