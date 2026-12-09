@@ -17,8 +17,8 @@
   </tr>
   <tr>
     <td>
-      <img src="./assets/icons/nyxxworks.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/nyxxworks"><b>NyxxWorks</b></a><br/>
-      <a href="https://github.com/KazeKaze93/nyxxworks"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/nyxxworks.svg" height="30" alt=""/></a>
+      <img src="./assets/icons/nyxdiffusion.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/nyxdiffusion"><b>NyxDiffusion</b></a><br/>
+      <a href="https://github.com/KazeKaze93/nyxdiffusion"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/nyxdiffusion.svg" height="30" alt=""/></a>
     </td>
     <td>An interface built around the path of a picture: make a sheet of drafts, pick the best, finish, fix and letter only those. One page for the WebUI family and ComfyUI. In development.</td>
   </tr>
