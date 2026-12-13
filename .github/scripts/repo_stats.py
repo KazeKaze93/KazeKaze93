@@ -27,7 +27,6 @@ REPOS = [
     "sd-anatomy-fix",
     "adetailer-hires-sync",
     "RuleDesk",
-    "RuleDesk-Desktop",
 ]
 
 HEIGHT = 16

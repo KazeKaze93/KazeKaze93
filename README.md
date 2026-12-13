@@ -66,13 +66,6 @@
     </td>
     <td>A userscript for rule34.xxx: artist feed, collections, search panel, download manager. All data stays in your browser.</td>
   </tr>
-  <tr>
-    <td>
-      <img src="./assets/ruledesk.png" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/RuleDesk-Desktop"><b>RuleDesk-Desktop</b></a><br/>
-      <a href="https://github.com/KazeKaze93/RuleDesk-Desktop"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/RuleDesk-Desktop.svg" height="30" alt=""/></a>
-    </td>
-    <td>A desktop client for booru sites with a local database. Archived.</td>
-  </tr>
 </table>
 
 <br/>
