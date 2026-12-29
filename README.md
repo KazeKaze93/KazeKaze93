@@ -20,7 +20,7 @@
       <img src="./assets/icons/nyxdiffusion.svg" width="18" height="18" align="absmiddle" alt=""/>&nbsp;<a href="https://github.com/KazeKaze93/nyxdiffusion"><b>NyxDiffusion</b></a><br/>
       <a href="https://github.com/KazeKaze93/nyxdiffusion"><img src="https://raw.githubusercontent.com/KazeKaze93/KazeKaze93/output/stats/nyxdiffusion.svg" height="30" alt=""/></a>
     </td>
-    <td>A desktop app for image generation built around the path of a picture: make a sheet of drafts, pick the best, finish, fix and letter only those. Its own engine on ComfyUI's core, for any model family; it also runs inside ComfyUI and the WebUI family. In development.</td>
+    <td>A desktop app for pictures, video, sound and 3D on your own computer: make cheap drafts, pick the best, and finish, fix and letter only those. Its own engine on ComfyUI's core, for many model families, with no node graph.</td>
   </tr>
   <tr>
     <td>
